@@ -14,4 +14,16 @@ gs://dataproc-initialization-actions/jupyter/jupyter.sh
 
 Use
 gs://dataproc-initialization-actions/jupyter/jupyter.sh
+
+Open tunnel to VM
+gloud compute ssh --zone=us-central1-a \
+  --ssh-flag="-D" \
+  --ssh-flag="10000" \
+  --ssh-flag="-N" \
+  "spark-1-m"
+Notes:
+  10000: local port
+  -D: allow direct port forwarding
+  -N: do not open a remote shell
+
 ----
