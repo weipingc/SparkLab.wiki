@@ -1,0 +1,4 @@
+### List all available initialization script for dataproc nodes
+----
+gsutil ls gs://dataproc-initialization-actions/
+----
