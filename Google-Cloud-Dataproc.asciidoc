@@ -1,5 +1,10 @@
 ### Find initialization script for Jupyter in dataproc nodes
 ----
+Install gsutil first
+1. Google gsutil
+2. Go to https://cloud.google.com/storage/docs/gsutil_install
+3. curl https://sdk.cloud.google.com | bash
+
 ~ => gsutil ls gs://dataproc-initialization-actions/
 ~ => gsutil ls gs://dataproc-initialization-actions/jupyter
 gs://dataproc-initialization-actions/jupyter/
