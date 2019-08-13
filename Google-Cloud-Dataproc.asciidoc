@@ -1,4 +1,12 @@
-### List all available initialization script for dataproc nodes
+### Find initialization script for Jupyter in dataproc nodes
 ----
-gsutil ls gs://dataproc-initialization-actions/
+~ => gsutil ls gs://dataproc-initialization-actions/
+~ => gsutil ls gs://dataproc-initialization-actions/jupyter
+gs://dataproc-initialization-actions/jupyter/
+gs://dataproc-initialization-actions/jupyter/README.MD
+gs://dataproc-initialization-actions/jupyter/__init__.py
+gs://dataproc-initialization-actions/jupyter/jupyter.sh
+
+Use
+gs://dataproc-initialization-actions/jupyter/jupyter.sh
 ----
