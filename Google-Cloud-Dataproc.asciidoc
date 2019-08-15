@@ -16,14 +16,16 @@ Use
 gs://dataproc-initialization-actions/jupyter/jupyter.sh
 
 Open tunnel to VM
-gcloud compute ssh --zone=us-central1-a \
+  gcloud compute ssh --zone=us-central1-a \
   --ssh-flag="-D" \
   --ssh-flag="10000" \
   --ssh-flag="-N" \
   "spark-1-m"
 Notes:
-  10000: local port
-  -D: allow direct port forwarding
+  10000: Socks port
+  -D: Dynamic port forwarding
   -N: do not open a remote shell
-
+Or
+  gcloud beta compute --project dynahive ssh spark-1-m --zone=us-central1-a --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N
+Refer https://help.ubuntu.com/community/SSH/OpenSSH/PortForwarding
 ----
