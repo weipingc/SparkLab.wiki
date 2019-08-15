@@ -16,6 +16,7 @@ Use
 gs://dataproc-initialization-actions/jupyter/jupyter.sh
 
 Open tunnel to VM
+  gcloud compute ssh --zone=us-central1-a spark-1-m --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N
   gcloud compute ssh --zone=us-central1-a --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N spark-1-m
   gcloud compute ssh --zone=us-central1-a \
   --ssh-flag="-D" \
