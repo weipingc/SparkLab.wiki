@@ -15,6 +15,8 @@ gs://dataproc-initialization-actions/jupyter/jupyter.sh
 Use
 gs://dataproc-initialization-actions/jupyter/jupyter.sh
 
-Open tunnel to VM, refer:
+Open tunnel to VM, refer the following link.
 ----
+
+How to access Dataproc WebUI, refer:
     https://github.com/weipingc/GoogleCloud/wiki/SSH-Tunnel-to-VM
