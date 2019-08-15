@@ -27,5 +27,6 @@ Notes:
   -N: do not open a remote shell
 Or
   gcloud beta compute --project dynahive ssh spark-1-m --zone=us-central1-a --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N
+
 Refer https://help.ubuntu.com/community/SSH/OpenSSH/PortForwarding
 ----
