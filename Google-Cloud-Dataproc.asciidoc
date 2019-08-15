@@ -15,29 +15,6 @@ gs://dataproc-initialization-actions/jupyter/jupyter.sh
 Use
 gs://dataproc-initialization-actions/jupyter/jupyter.sh
 
-Open tunnel to VM
-  gcloud compute ssh --zone=us-central1-a spark-1-m --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N
-  gcloud compute ssh --zone=us-central1-a --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N spark-1-m
-  gcloud compute ssh --zone=us-central1-a \
-  --ssh-flag="-D" \
-  --ssh-flag="10000" \
-  --ssh-flag="-N" \
-  "spark-1-m"
-Notes:
-  10000: Socks port
-  -D: Dynamic port forwarding
-  -N: do not open a remote shell
-Or
-  gcloud beta compute --project dynahive ssh spark-1-m --zone=us-central1-a --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N
-
-Then open browser:
-open -a "/Applications/Google Chrome.app" \
---args 'http://spark-1-m:8080' \
---proxy-server="socks5://localhost:10000" \
---host-resolver-rules="MAP * 0.0.0.0 , EXCLUDE localhost" \
---user-data-dir="/tmp/spark-1-m-20190815a"
-
-Then go to http://spark-1-m:8088
-
-Refer https://help.ubuntu.com/community/SSH/OpenSSH/PortForwarding
+Open tunnel to VM, refer:
 ----
+    https://github.com/weipingc/GoogleCloud/wiki/SSH-Tunnel-to-VM
