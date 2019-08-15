@@ -28,5 +28,7 @@ Notes:
 Or
   gcloud beta compute --project dynahive ssh spark-1-m --zone=us-central1-a --ssh-flag=-D --ssh-flag=10000 --ssh-flag=-N
 
+Then open http://spark-1-m:8088
+
 Refer https://help.ubuntu.com/community/SSH/OpenSSH/PortForwarding
 ----
