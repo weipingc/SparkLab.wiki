@@ -1,0 +1,6 @@
+
+https://www.youtube.com/watch?v=REg1ACa47Q8&list=PLkz1SCf5iB4dXiPdFD4hXwheRGRwhmd6K&index=6[Spark Tutorial - Introduction to Dataframes] by https://www.youtube.com/channel/UC8OU1Tc1kxiI37uXBAbTX7A[
+Learning Journal]
+
+Data download:
+https://www.kaggle.com/osmi/mental-health-in-tech-survey
